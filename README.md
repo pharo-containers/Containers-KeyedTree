@@ -1,8 +1,10 @@
 # Containers-KeyedTree
-A hierarchical data structure that provides path-based access to nested elements with dictionary-like functionality. Perfect for configuration management, file system structures & hierarchical data organization.
 
-![Pharo Version](https://img.shields.io/badge/Pharo-10+-blue)
+[![CI](https://github.com/pharo-containers/Containers-KeyedTree/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-KeyedTree/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+A hierarchical data structure that provides path-based access to nested elements with dictionary-like functionality. Perfect for configuration management, file system structures & hierarchical data organization.
 
 ## What is a KeyedTree?
 A KeyedTree is a specialized dictionary that allows nested structures where values can be accessed through path-based keys. Each node can contain both direct values and subtrees, enabling hierarchical data organization similar to file systems or nested configurations.
@@ -13,7 +15,7 @@ The following script installs Containers-KeyedTree in Pharo.
 ```smalltalk
 Metacello new
   baseline: 'ContainersKeyedTree';
-  repository: 'github://pharo-containers/Containers-KeyedTree/src';
+  repository: 'github://pharo-containers/Containers-KeyedTree:v1.0.0/';
   load.
 ```
 
@@ -23,7 +25,7 @@ Add the following code to your Metacello baseline or configuration:
 ```smalltalk
 spec 
    baseline: 'ContainersKeyedTree' 
-   with: [ spec repository: 'github://pharo-containers/Containers-KeyedTree/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-KeyedTree:v1.0.0/' ].
 ```
 
 ## Why use Containers-KeyedTree?
